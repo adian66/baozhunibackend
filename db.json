@@ -1,0 +1,34 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2b$10$IHtjWR4hdYWpBunR989EB..NJOVzPvyNPhTwb17qAo1HYtVf64Jce"
+    },
+    {
+      "id": 1763138138801,
+      "username": "adian",
+      "password": "$2b$10$e7qysy17EAMiZfh8mJ.gR.gYtjgBN.CsE98guUhQ729Kn7jGzoq.m"
+    },
+    {
+      "id": "1763189060843",
+      "username": "tan",
+      "password": "$2b$10$QXtdVwufGKI3sM/q4VpaL.Rv7UoQQ.3U1JD9J2XoymcORG2QhekYC",
+      "nickname": "tan",
+      "avatar": "/static/icons/user.png",
+      "likedList": [],
+      "collectList": [],
+      "uploadedList": []
+    },
+    {
+      "id": "1763191614249",
+      "username": "qwe",
+      "password": "$2b$10$yaMEk2QzeffoOdeNPObLIOmU6CKe2Us3YbPo3loUVtLVOGC.4Nvia",
+      "nickname": "qwe",
+      "avatar": "/static/icons/user.png",
+      "likedList": [],
+      "collectList": [],
+      "uploadedList": []
+    }
+  ]
+}
